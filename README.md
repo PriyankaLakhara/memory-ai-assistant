@@ -42,7 +42,7 @@ The assistant stores meaningful user information rather than storing every conve
 
 ```text
 memory-ai-assistant/
-├── app.py
+├── cli_app.py
 ├── streamlit_app.py
 ├── requirements.txt
 ├── README.md
